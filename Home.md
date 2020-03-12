@@ -7,7 +7,7 @@ Jiran contain all cyrillic alphas.
 
 ## Features
 * Powered by [QMK firmware](https://docs.qmk.fm/#/)
-* Works on pro micro
+* Works on Pro Micro or [nRFMicro](https://github.com/joric/nrfmicro)
 * Supports all kind of switches (MX, Apls, Choc)
 * Supports 2 and 5 pin mount for switches
 * Supports MillMax socket
