@@ -12,7 +12,6 @@ Jiran contain all cyrillic alphas.
 * Supports 2 and 5 pin mount for switches
 * Supports MillMax socket
 * Supports 1 color in switch led backlight
-* Supports num lock, caps lock and scroll lock led indication
 * Halves work via serial or i2c
 
 ## Layout
