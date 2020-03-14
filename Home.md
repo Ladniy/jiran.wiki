@@ -43,7 +43,7 @@ Detecting USB port, reset your controller now...
 | Name                               | Value         | Package           | Count        | Optional  |
 | :--------------------------------- | ------------: | :---------------- | -----------: | :-------- |
 | [Basic Case](http://tiny.cc/8paalz)|               |                   | 1            |           |
-| Pro micro                          | 5V 16MHz      | 17.78x33.02mm     | 2            |           |
+| [Pro micro](shorturl.at/ptTX2)     | 5V 16MHz      | 17.78x33.02mm     | 2            |           |
 | Switch                             |               | MX/Alps/Choc      | 56           |           |
 | Diode                              | 1N4148        | THT/SMD (SOD-123) | 56           |           |
 | Resistor                           | 4.7k          | THT/SMD (1206)    | 2            |  yes      |
