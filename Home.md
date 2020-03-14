@@ -42,7 +42,7 @@ Detecting USB port, reset your controller now...
 ## Building
 Bill of materials:
 | Name                                                                  | Value         | Package           | Count        | Optional  | Comment                                   |
-| :-------------                                                        | ------------: | :---------------- | -----------: | :-------- | :-----------------                        |
+| :---------------------------------------------------------------------| ------------: | :---------------- | -----------: | :-------- | :-----------------------------------------|
 | [Basic Case](https://github.com/Ladniy/jiran-breakoff/wiki/Production)|               |                   | 1            |           |                                           |
 | Pro micro                                                             | 5V 16MHz      | 17.78x33.02mm     | 2            |           |                                           |
 | Switch                                                                |               | MX/Alps/Choc      | 56           |           |                                           |
