@@ -40,17 +40,16 @@ When you see this log in console push the reset switch.
 Detecting USB port, reset your controller now...
 ```
 ## Building
-Bill of materials:
-| Name                               | Value         | Package           | Count        | Optional  | Comment                           |
-| :--------------------------------- | ------------: | :---------------- | -----------: | :-------- | :---------------------------------|
-| [Basic Case](http://tiny.cc/8paalz)|               |                   | 1            |           |                                   |
-| Pro micro                          | 5V 16MHz      | 17.78x33.02mm     | 2            |           |                                   |
-| Switch                             |               | MX/Alps/Choc      | 56           |           |                                   |
-| Diode                              | 1N4148        | THT/SMD (SOD-123) | 56           |           |                                   |
-| Resistor                           | 4.7k          | THT/SMD (1206)    | 2            |  yes      | Must be placed on the master half |
-| TRRS jack                          |               | PJ-320A           | 2            |           |                                   |
-| Tact switch                        |               | DIP 3X6X4,3mm     | 2            |  yes      |                                   |
-| Mosfet                             | 2N7002        | SOT-123           | 2            |  yes      | Optional for LED's                |
-| Resistor                           | 10k           | THT/SMD (1206)    | 2            |  yes      | Optional for LED's                |
-| Resistor                           | 330           | THT/SMD (1206)    | 56           |  yes      | Optional for LED's                |
-| LED                                |               | THT 1.8mm         | 56           |  yes      | Optional                          |
+| Name                               | Value         | Package           | Count        | Optional  |
+| :--------------------------------- | ------------: | :---------------- | -----------: | :-------- |
+| [Basic Case](http://tiny.cc/8paalz)|               |                   | 1            |           |
+| Pro micro                          | 5V 16MHz      | 17.78x33.02mm     | 2            |           |
+| Switch                             |               | MX/Alps/Choc      | 56           |           |
+| Diode                              | 1N4148        | THT/SMD (SOD-123) | 56           |           |
+| Resistor                           | 4.7k          | THT/SMD (1206)    | 2            |  yes      |
+| TRRS jack                          |               | PJ-320A           | 2            |           |
+| Tact switch                        |               | DIP 3X6X4,3mm     | 2            |  yes      |
+| Mosfet                             | 2N7002        | SOT-123           | 2            |  yes      |
+| Resistor                           | 10k           | THT/SMD (1206)    | 2            |  yes      |
+| Resistor                           | 330           | THT/SMD (1206)    | 56           |  yes      |
+| LED                                |               | THT 1.8mm         | 56           |  yes      |
