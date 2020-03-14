@@ -39,7 +39,7 @@ When you see this log in console push the reset switch.
 * The firmware size is fine - 18754/28672 (65%, 9918 bytes free)
 Detecting USB port, reset your controller now...
 ```
-## Building
+## Build Guide
 | Name        | Value    | Package           | Qty  | Optional | Aliexpress                  |
 | :---------- | -------: | :---------------- | ---: | :------- | :-------------------------- |
 | PCB         |          |                   | 2    |          |                             |
@@ -58,3 +58,6 @@ Detecting USB port, reset your controller now...
 | Tact switch |          | DIP 3X6X4,3mm     | 2    |  yes     | [$0.9](http://ali.onl/1yTY) |
 | Mosfet      | 2N7002   | SOT-23            | 2    |  yes     | [$0.7](http://ali.onl/1yU0) |
 | LED         |          | THT 1.8mm         | 56   |  yes     | [$1.05](http://ali.onl/1yTW)|
+
+Please follow [iBOM](https://github.com/Ladniy/jiran-breakoff/tree/master/Pcb/bom) to properly position the components on the PCB.
+
