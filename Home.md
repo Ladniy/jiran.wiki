@@ -42,14 +42,19 @@ Detecting USB port, reset your controller now...
 ## Building
 | Name                               | Value         | Package           | Count        | Optional  |
 | :--------------------------------- | ------------: | :---------------- | -----------: | :-------- |
+| [PCB](http://tiny.cc/8paalz)       |               |                   | 2            |           |
 | [Basic Case](http://tiny.cc/8paalz)|               |                   | 1            |           |
+| [Bumpons](http://ali.onl/1yU1)     |               |                   | 1            |           |
+| [Standoff](http://ali.onl/1yTR)    | 3mm           | M2                | 10           |           |
+| [Standoff](http://ali.onl/1yTR)    | 6mm           | M2                | 4            |           |
+| [Screw](http://ali.onl/1yTS)       | 3mm           | M2                | 28           |           |
 | [Pro micro](http://ali.onl/1yTC)   | 5V 16MHz      | 17.78x33.02mm     | 2            |           |
 | Switch                             |               | MX/Alps/Choc      | 56           |           |
-| Diode                              | 1N4148        | THT/SMD (SOD-123) | 56           |           |
-| Resistor                           | 4.7k          | THT/SMD (1206)    | 2            |  yes      |
-| TRRS jack                          |               | PJ-320A           | 2            |           |
-| Tact switch                        |               | DIP 3X6X4,3mm     | 2            |  yes      |
-| Mosfet                             | 2N7002        | SOT-123           | 2            |  yes      |
-| Resistor                           | 10k           | THT/SMD (1206)    | 2            |  yes      |
-| Resistor                           | 330           | THT/SMD (1206)    | 56           |  yes      |
-| LED                                |               | THT 1.8mm         | 56           |  yes      |
+| [Diode](http://ali.onl/1yTU)       | 1N4148        | THT/SMD (SOD-123) | 56           |           |
+| [Resistor](http://ali.onl/1yTV)    | 4.7k          | THT/SMD (1206)    | 2            |  yes      |
+| [Resistor](http://ali.onl/1yTV)    | 10k           | THT/SMD (1206)    | 2            |  yes      |
+| [Resistor](http://ali.onl/1yTV)    | 330           | THT/SMD (1206)    | 56           |  yes      |
+| [TRRS jack](http://ali.onl/1yTX)   |               | PJ-320A           | 2            |           |
+| [Tact switch](http://ali.onl/1yTY) |               | DIP 3X6X4,3mm     | 2            |  yes      |
+| [Mosfet](http://ali.onl/1yU0)      | 2N7002        | SOT-23            | 2            |  yes      |
+| [LED](http://ali.onl/1yTW)         |               | THT 1.8mm         | 56           |  yes      |
