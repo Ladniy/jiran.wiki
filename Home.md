@@ -62,8 +62,13 @@ Bill of material:
 | Mosfet      | 2N7002   | SOT-23            | 2    |  yes     | [$0.7](http://ali.onl/1yU0) |
 | LED         |          | THT 1.8mm         | 56   |  yes     | [$1.05](http://ali.onl/1yTW)|
 
-* 4.7k resistor are optional, if you want to use trough serial
+* 4.7k resistor are optional, if you want to use keyboard trough I2C
 * Mosfet, LED, 10k and 330r resistors optional, they are used for backlighting
+
+### Optional parts
+* [3.5mm hotswap heders for pro micro](http://ali.onl/1yUi)
+* [Black](http://ali.onl/1yU1) or [clear](http://ali.onl/1yUi) bumpones for legs
+* [TRRS cable](http://ali.onl/1yUj)
 
 ### [iBom](https://github.com/folknology/iBom)
 
