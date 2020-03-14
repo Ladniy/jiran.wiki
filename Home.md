@@ -39,3 +39,5 @@ When you see this log in console push the reset switch.
 * The firmware size is fine - 18754/28672 (65%, 9918 bytes free)
 Detecting USB port, reset your controller now...
 ```
+## Building
+BOM:
