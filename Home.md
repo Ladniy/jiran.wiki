@@ -63,7 +63,7 @@ Bill of material:
 | LED         |          | THT 1.8mm         | 56   |  yes     | [$1.05](http://ali.onl/1yTW)|
 
 * 4.7k resistor are optional, if you want to use trough serial
-* Mosfetm, LED, 10k and 330r resistors optional, they are used for backlighting
+* Mosfet, LED, 10k and 330r resistors optional, they are used for backlighting
 
 ### [iBom](https://github.com/folknology/iBom)
 
