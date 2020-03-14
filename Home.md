@@ -3,7 +3,8 @@ Welcome to the jiran-breakoff wiki!
 Jiran - is a 6x4 matrix ergo keyboard with additional 3 thumb and 1 pinky keys.
 
 Jiran was designed to increase typing speed and protect hands from tunnel syndrome.
-Jiran contain all cyrillic alphas.
+
+Jiran also contain all cyrillic alphas.
 
 ## Features
 * Powered by [QMK firmware](https://docs.qmk.fm/#/)
@@ -19,6 +20,7 @@ Jiran contain all cyrillic alphas.
 You can see default layout here: [keyboard-layout-editor.com](http://www.keyboard-layout-editor.com/#/gists/0547cd126f61f8c3f76b0a9952901da4)
 
 You can modify layout and make pull request in my [QMK repository](https://github.com/Ladniy/qmk_firmware/tree/master/keyboards/jiran), please follow the [rules.](https://docs.qmk.fm/#/newbs_building_firmware)
+
 <img src="https://i.imgur.com/6in9lCE.png"/>
 
 ## Firmware
@@ -61,4 +63,5 @@ Bill of material:
 | LED         |          | THT 1.8mm         | 56   |  yes     | [$1.05](http://ali.onl/1yTW)|
 
 Please follow [iBOM](https://github.com/Ladniy/jiran-breakoff/tree/master/Pcb/bom) to properly position the components on the PCB.
+
 <img src="https://i.imgur.com/J00n65D.png"/>
