@@ -44,12 +44,12 @@ Detecting USB port, reset your controller now...
 | :---------- | -------: | :---------------- | ---: | :------- | :-------------------------- |
 | PCB         |          |                   | 2    |          |                             |
 | Basic Case  |          |                   | 1    |          |                             |
+| Switch      |          | MX/Alps/Choc      | 56   |          |                             |
 | Bumpons     |          |                   | 12   |          | [$1.46](http://ali.onl/1yU1)|
 | Standoff    | 3mm      | M2                | 10   |          | [$0.85](http://ali.onl/1yTR)|
 | Standoff    | 6mm      | M2                | 4    |          | [$1.42](http://ali.onl/1yTR)|
 | Screw       | 3mm      | M2                | 28   |          | [$0.87](http://ali.onl/1yTS)|
 | Pro micro   | 5V 16MHz | 17.78x33.02mm     | 2    |          | [$3.19](http://ali.onl/1yTC)|
-| Switch      |          | MX/Alps/Choc      | 56   |          |                             |
 | Diode       | 1N4148   | THT/SMD (SOD-123) | 56   |          | [$0.85](http://ali.onl/1yTU)|
 | Resistor    | 4.7k     | THT/SMD (1206)    | 2    |  yes     | [$0.51](http://ali.onl/1yTV)|
 | Resistor    | 10k      | THT/SMD (1206)    | 2    |  yes     | [$0.51](http://ali.onl/1yTV)|
