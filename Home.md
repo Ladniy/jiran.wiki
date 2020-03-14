@@ -40,6 +40,7 @@ When you see this log in console push the reset switch.
 Detecting USB port, reset your controller now...
 ```
 ## Build Guide
+Bill of material:
 | Name        | Value    | Package           | Qty  | Optional | Aliexpress                  |
 | :---------- | -------: | :---------------- | ---: | :------- | :-------------------------- |
 | PCB         |          |                   | 2    |          |                             |
@@ -60,4 +61,4 @@ Detecting USB port, reset your controller now...
 | LED         |          | THT 1.8mm         | 56   |  yes     | [$1.05](http://ali.onl/1yTW)|
 
 Please follow [iBOM](https://github.com/Ladniy/jiran-breakoff/tree/master/Pcb/bom) to properly position the components on the PCB.
-
+<img src="https://i.imgur.com/J00n65D.png"/>
