@@ -40,21 +40,21 @@ When you see this log in console push the reset switch.
 Detecting USB port, reset your controller now...
 ```
 ## Building
-| Name                               | Value         | Package           | Count        | Optional  |
-| :--------------------------------- | ------------: | :---------------- | -----------: | :-------- |
-| [PCB](http://tiny.cc/8paalz)       |               |                   | 2            |           |
-| [Basic Case](http://tiny.cc/8paalz)|               |                   | 1            |           |
-| [Bumpons](http://ali.onl/1yU1)     |               |                   | 12           |           |
-| [Standoff](http://ali.onl/1yTR)    | 3mm           | M2                | 10           |           |
-| [Standoff](http://ali.onl/1yTR)    | 6mm           | M2                | 4            |           |
-| [Screw](http://ali.onl/1yTS)       | 3mm           | M2                | 28           |           |
-| [Pro micro](http://ali.onl/1yTC)   | 5V 16MHz      | 17.78x33.02mm     | 2            |           |
-| Switch                             |               | MX/Alps/Choc      | 56           |           |
-| [Diode](http://ali.onl/1yTU)       | 1N4148        | THT/SMD (SOD-123) | 56           |           |
-| [Resistor](http://ali.onl/1yTV)    | 4.7k          | THT/SMD (1206)    | 2            |  yes      |
-| [Resistor](http://ali.onl/1yTV)    | 10k           | THT/SMD (1206)    | 2            |  yes      |
-| [Resistor](http://ali.onl/1yTV)    | 330           | THT/SMD (1206)    | 56           |  yes      |
-| [TRRS jack](http://ali.onl/1yTX)   |               | PJ-320A           | 2            |           |
-| [Tact switch](http://ali.onl/1yTY) |               | DIP 3X6X4,3mm     | 2            |  yes      |
-| [Mosfet](http://ali.onl/1yU0)      | 2N7002        | SOT-23            | 2            |  yes      |
-| [LED](http://ali.onl/1yTW)         |               | THT 1.8mm         | 56           |  yes      |
+| Name        | Value    | Package           | Qty  | Optional | Aliexpress                  |
+| :---------- | -------: | :---------------- | ---: | :------- | :-------------------------- |
+| PCB         |          |                   | 2    |          |                             |
+| Basic Case  |          |                   | 1    |          |                             |
+| Bumpons     |          |                   | 12   |          | [$1.46](http://ali.onl/1yU1)|
+| Standoff    | 3mm      | M2                | 10   |          | [$0.85](http://ali.onl/1yTR)|
+| Standoff    | 6mm      | M2                | 4    |          | [$1.42](http://ali.onl/1yTR)|
+| Screw       | 3mm      | M2                | 28   |          | [$0.87](http://ali.onl/1yTS)|
+| Pro micro   | 5V 16MHz | 17.78x33.02mm     | 2    |          | [$3.19](http://ali.onl/1yTC)|
+| Switch      |          | MX/Alps/Choc      | 56   |          |                             |
+| Diode       | 1N4148   | THT/SMD (SOD-123) | 56   |          | [$0.85](http://ali.onl/1yTU)|
+| Resistor    | 4.7k     | THT/SMD (1206)    | 2    |  yes     | [$0.51](http://ali.onl/1yTV)|
+| Resistor    | 10k      | THT/SMD (1206)    | 2    |  yes     | [$0.51](http://ali.onl/1yTV)|
+| Resistor    | 330      | THT/SMD (1206)    | 56   |  yes     | [$0.51](http://ali.onl/1yTV)|
+| TRRS jack   |          | PJ-320A           | 2    |          | [$1.17](http://ali.onl/1yTX)|
+| Tact switch |          | DIP 3X6X4,3mm     | 2    |  yes     | [$0.9](http://ali.onl/1yTY) |
+| Mosfet      | 2N7002   | SOT-23            | 2    |  yes     | [$0.7](http://ali.onl/1yU0) |
+| LED         |          | THT 1.8mm         | 56   |  yes     | [$1.05](http://ali.onl/1yTW)|
