@@ -44,7 +44,7 @@ Detecting USB port, reset your controller now...
 | :--------------------------------- | ------------: | :---------------- | -----------: | :-------- |
 | [PCB](http://tiny.cc/8paalz)       |               |                   | 2            |           |
 | [Basic Case](http://tiny.cc/8paalz)|               |                   | 1            |           |
-| [Bumpons](http://ali.onl/1yU1)     |               |                   | 1            |           |
+| [Bumpons](http://ali.onl/1yU1)     |               |                   | 12           |           |
 | [Standoff](http://ali.onl/1yTR)    | 3mm           | M2                | 10           |           |
 | [Standoff](http://ali.onl/1yTR)    | 6mm           | M2                | 4            |           |
 | [Screw](http://ali.onl/1yTS)       | 3mm           | M2                | 28           |           |
