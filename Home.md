@@ -56,11 +56,16 @@ Bill of material:
 | Diode       | 1N4148   | THT/SMD (SOD-123) | 56   |          | [$0.85](http://ali.onl/1yTU)|
 | Resistor    | 4.7k     | THT/SMD (1206)    | 2    |  yes     | [$0.51](http://ali.onl/1yTV)|
 | Resistor    | 10k      | THT/SMD (1206)    | 2    |  yes     | [$0.51](http://ali.onl/1yTV)|
-| Resistor    | 330      | THT/SMD (1206)    | 56   |  yes     | [$0.51](http://ali.onl/1yTV)|
+| Resistor    | 330r     | THT/SMD (1206)    | 56   |  yes     | [$0.51](http://ali.onl/1yTV)|
 | TRRS jack   |          | PJ-320A           | 2    |          | [$1.17](http://ali.onl/1yTX)|
 | Tact switch |          | DIP 3X6X4,3mm     | 2    |  yes     | [$0.9](http://ali.onl/1yTY) |
 | Mosfet      | 2N7002   | SOT-23            | 2    |  yes     | [$0.7](http://ali.onl/1yU0) |
 | LED         |          | THT 1.8mm         | 56   |  yes     | [$1.05](http://ali.onl/1yTW)|
+
+* 4.7k resistor are optional, if you want to use trough serial
+* Mosfetm, LED, 10k and 330r resistors optional, they are used for backlighting
+
+### [iBom](https://github.com/folknology/iBom)
 
 Please follow [iBOM](https://github.com/Ladniy/jiran-breakoff/tree/master/Pcb/bom) to properly position the components on the PCB.
 
