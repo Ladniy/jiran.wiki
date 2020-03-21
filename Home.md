@@ -75,3 +75,13 @@ Bill of material:
 Please follow [iBOM](https://github.com/Ladniy/jiran-breakoff/tree/master/Pcb/bom) to properly position the components on the PCB.
 
 <img src="https://i.imgur.com/J00n65D.png"/>
+
+### [TRRS - Serial or I2C]
+
+Jiran keyboard support two type of split connection - Serial and I2C.
+
+If you need to use __serial__ connection (for [nRFMicro](https://github.com/joric/nrfmicro) or you can't find TRRS cable) you need to solder __only lower__ jumper (red square at a image) at a __both__ PCB's.
+
+<img src="https://i.imgur.com/vwahKMl.png"/>
+
+Or if you want to use __I2C__ connection you need to solder __both__ jumper's at __both__ PCB's.
