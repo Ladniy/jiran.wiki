@@ -72,11 +72,11 @@ Bill of material:
 
 ### [iBom](https://github.com/folknology/iBom)
 
-Please follow [iBOM](https://github.com/Ladniy/jiran-breakoff/tree/master/Pcb/bom) to properly position the components on the PCB.
+Please follow my [iBOM file](https://github.com/Ladniy/jiran-breakoff/tree/master/Pcb/bom) to properly position the components on the PCB.
 
 <img src="https://i.imgur.com/J00n65D.png"/>
 
-### [TRRS - Serial or I2C]
+### TRRS - Serial or I2C
 
 Jiran keyboard support two type of split connection - Serial and I2C.
 
