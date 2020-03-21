@@ -1,5 +1,9 @@
 ## PCB and case manufacturers
 
+I created all the necessary files for production. If you need the files in a specific format - write to me, I will add them to the repository.
+
+[3D printable or CNC machined case.](https://github.com/Ladniy/jiran-case)
+
 ### [JLC.PCB](www.jlcpcb.com)
 
 Upload gerber file (you can choose betwen old and new MechCult logo's), set all settings by default.
@@ -19,6 +23,8 @@ $9.40 for PCB + $9.85 for shipping (depends of country) = $19.25.
 
 [Cover](https://github.com/Ladniy/jiran-breakoff/blob/master/Case/FR-4/Cover/Gerbers/Gerbers.zip) - $9.77 for FR-4 cover.
 $2 for PCB + $7.77 for shipping (depends of country) = $9.77.
+
+Total price for all component's (PCB's and FR-4 case) - $52.67.
 
 ### [Elecrow](https://www.elecrow.com)
 
