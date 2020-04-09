@@ -67,7 +67,7 @@ Bill of material:
 * Mosfet, LED, 10k and 330r resistors optional, they are used for backlighting
 
 ### Optional parts
-* [3.5mm hotswap heders for pro micro](http://ali.onl/1yUi)
+* [3.5mm hotswap heders for pro micro](http://ali.onl/1zRX)
 * [Black](http://ali.onl/1yU1) or [clear](http://ali.onl/1yUi) bumpones for legs
 * [TRRS cable](http://ali.onl/1yUj)
 
