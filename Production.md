@@ -10,7 +10,7 @@ Upload gerber file (you can choose betwen old and new MechCult logo's), set all 
 
 You can choose solder mask color and remove order number (1.5$ cost).
 
-[PCBs](https://github.com/Ladniy/jiran-breakoff/blob/master/Pcb/Gerbers/Gerbers_New_Silk.zip) - $14.25 for Jiran PCB's.
+[PCBs](https://github.com/Ladniy/jiran-breakoff/tree/master/jiran-classic/Gerbers) - $14.25 for Jiran PCB's.
 $9.40 for PCB + $9.85 for shipping (depends of country) - $5 new user coupon = $14.25.
 
 Standard assembly also provides FR-4 (PCB's material) top, bottom and cover piece's of case.
