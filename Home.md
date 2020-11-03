@@ -17,6 +17,11 @@ Jiran also contain all cyrillic alphas.
 * Supports 1 color in switch led backlight
 * Halves work via serial or i2c
 
+## Lineup
+* [jiran-classic](https://github.com/Ladniy/jiran/tree/master/jiran-classic): Classic version, support MX, Alps and Choc switches, and one color THT LEDs.
+* [jiran-hotswap](https://github.com/Ladniy/jiran/tree/master/jiran-hotswap): Hotswappable version for MX switches, have no any LEDs.
+* [jiran-cherry](https://github.com/Ladniy/jiran/tree/master/jiran-cherry): Cherry verison, support only MX switches, have no any LEDs, easy to build.
+
 ## Layout
 You can see default layout here: [keyboard-layout-editor.com](http://www.keyboard-layout-editor.com/#/gists/0547cd126f61f8c3f76b0a9952901da4)
 
