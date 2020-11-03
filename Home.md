@@ -9,8 +9,6 @@ Jiran also contain all cyrillic alphas.
 ## Features
 * Powered by [QMK firmware](https://docs.qmk.fm/#/)
 * Works on Pro Micro or [nRFMicro](https://github.com/joric/nrfmicro)
-* Digital row and pinky key are breakaway
-* Multilayout - you can build Jiran, [Jian](https://github.com/KGOH/Jian-Info), [Iris](https://keeb.io/products/iris-keyboard-split-ergonomic-keyboard) and [Corne layout](https://github.com/foostan/crkbd).
 * Supports all kind of switches (MX, Apls, Choc)
 * Supports 2 and 5 pin mount for switches
 * Supports MillMax socket
