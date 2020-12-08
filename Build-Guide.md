@@ -1,8 +1,8 @@
 ## Build Guide
 
-Here you 
+Here you can see almost all details of build Jiran.
 
-BOMs:
+### BOMs:
 
 <details>
 	<summary>Jiran Classic</summary>
@@ -67,7 +67,7 @@ BOMs:
 </details>
 
 * Mosfet, LED, 10k and 330r resistors optional, they are used for backlighting
-* Be careful when choosing the length of the screws, if your plate is more than 1.5mm thick, you should choose 6mm screws
+* Be careful when choosing the length of the screws, if your [plate](https://github.com/Ladniy/jiran/tree/master/case/fr-4/plate), [underplate](https://github.com/Ladniy/jiran/tree/master/case/fr-4/underplate) and [cover](https://github.com/Ladniy/jiran/tree/master/case/fr-4/cover) is more than 1.5mm thick, you should choose 6mm screws
 * Also you need TRS or TRRS cable for connection between halves, choose any you like
 
 ### Optional parts
