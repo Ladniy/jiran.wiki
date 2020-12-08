@@ -6,6 +6,7 @@ BOMs:
 
 <details>
 	<summary>Jiran Classic</summary>
+
 | Name        | Value    | Package           | Qty  | Optional | Aliexpress                  |
 | :---------- | -------: | :---------------- | ---: | :------- | :-------------------------- |
 | PCB         |          |                   | 2    |          |                             |
