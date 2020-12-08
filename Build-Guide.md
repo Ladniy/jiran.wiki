@@ -54,7 +54,7 @@ Here you can see almost all details of build Jiran.
 | PCB         |          |                   | 2    |          |                               |
 | Basic Case  |          |                   | 1    |          |                               |
 | Switch      |          | MX/Alps/Choc      | 56   |          |                               |
-| Socket      |          | MX Switch         | 56   |          | [$12.50](https://ali.onl/1yU1)|
+| Socket      |          | MX Switch         | 56   |          | [$12.50](https://ali.onl/1JxI)|
 | Bumpons     |          |                   | 12   |          | [$1.30](https://ali.onl/1yU1) |
 | Standoff    | 6mm      | M2                | 14   |          | [$1.74](https://ali.onl/1JxH) |
 | Screw       | 4mm      | M2                | 28   |          | [$1.57](https://ali.onl/1yTS) |
