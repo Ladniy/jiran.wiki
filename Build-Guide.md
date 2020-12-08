@@ -1,5 +1,11 @@
 ## Build Guide
-Bill of material:
+
+Here you 
+
+BOMs:
+
+<details>
+	<summary>Jiran Classic</summary>
 | Name        | Value    | Package           | Qty  | Optional | Aliexpress                  |
 | :---------- | -------: | :---------------- | ---: | :------- | :-------------------------- |
 | PCB         |          |                   | 2    |          |                             |
@@ -21,6 +27,8 @@ Bill of material:
 | LED         |          | THT 1.8mm         | 56   |  yes     | [$1.05](http://ali.onl/1yTW)|
 
 * Mosfet, LED, 10k and 330r resistors optional, they are used for backlighting
+
+</details>
 
 ### Optional parts
 * [3.5mm hotswap heders for pro micro](http://ali.onl/1zRX)
